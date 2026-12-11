@@ -5,7 +5,7 @@ Your Claude Code sessions at work above the Dock: what they tell each other, dec
 **[Download for Mac](https://github.com/bloonguyen1207/agentboard/releases/latest)** · [Guide](https://bloonguyen1207.github.io/agentboard/)
 
 - For Macs with Apple silicon, with Claude Code.
-- Free for one folder. Pro, a one-time licence for every folder, is coming.
+- Free for one folder. Pro, a one-time licence for every folder, is $29 once ($19 for the first five buyers; the guide shows the places left). Buy it from Settings › App › AgentBoard Pro or the [guide](https://bloonguyen1207.github.io/agentboard/).
 
 ## Install
 
